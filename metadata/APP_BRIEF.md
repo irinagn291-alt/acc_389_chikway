@@ -1,4 +1,4 @@
-<!-- gf-brief source=859f9613a0beb815bb5167ad65d26534b6413bae3148d62f765be403116d5dfa written=2026-11-27T14:56:26+03:00 -->
+<!-- gf-brief source=859f9613a0beb815bb5167ad65d26534b6413bae3148d62f765be403116d5dfa written=2026-11-27T14:57:11+03:00 -->
 # Chikway
 ## What it is
 Chikway is a one-handed timing game. A chicken sits on a wet road, and you hold to build charge, then release so it slides onto the next pad. Each landing continues a chain. A miss ends that chain, and the furthest pad stays saved on this device.
