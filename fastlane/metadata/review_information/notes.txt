@@ -1,0 +1,5 @@
+On a fresh install, complete or skip the four-page introduction to open the road. The Ledger starts empty. Hold the road and release when the projected landing marker highlights. A charge of 20–60 reaches the next pad. A release below 6 clears the charge and leaves the chicken in place. Releasing at 6–19 or above 60 ends the chain. Use Roost again to start at pad 0.
+
+Open Ledger to check saved attempts, Speeds to compare the same hold across the three rain speeds, and Setup to toggle landing haptics, replay the introduction or open the bundled Road guide. Setup also lets you erase saved runs after confirmation. Relaunching during an open run resumes at the last pad with charge cleared and Medium rain. VoiceOver offers Charge and Release actions. System Reduce Motion stills the rain and settles slides immediately.
+
+The game runs offline with bundled artwork and Apple system frameworks. Run history and settings are stored on the device. There are no runtime permission prompts, accounts, purchases, ads, analytics or network integrations. The in-app text is in English. Supported devices are iPhone and iPad running iOS or iPadOS 17.0 or later.

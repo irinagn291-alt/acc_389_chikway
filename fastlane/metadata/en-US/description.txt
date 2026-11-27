@@ -1,0 +1,5 @@
+Press and hold the wet road to build charge, then let go to slide your chicken toward the next pad. The projected landing marker lights up when the charge is in range. Each landing keeps the chain going. A miss ends the chain and saves your best pad.
+
+The storm cycles through three rain speeds. Each changes how fast you charge, so watch the marker as you hold. Compare all three speeds, check your dated attempts in the Ledger, and replay the illustrated introduction anytime from Setup.
+
+Play offline on iPhone and iPad. Use VoiceOver’s Charge and Release actions or turn on Reduce Motion in your device settings to still the rain streaks and show the slide result immediately.

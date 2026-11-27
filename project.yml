@@ -1,0 +1,78 @@
+name: Spatterisle
+options:
+  bundleIdPrefix: com.spatterisle
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.2"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+targets:
+  Spatterisle:
+    type: application
+    platform: iOS
+    sources:
+      - path: Spatterisle
+    resources:
+      - path: PrivacyInfo.xcprivacy
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spatterisle.highway
+        PRODUCT_NAME: Spatterisle
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_CFBundleDisplayName: Chikway
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.lifestyle
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "1.0.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        CODE_SIGN_STYLE: Automatic
+  SpatterisleTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: SpatterisleTests
+    dependencies:
+      - target: Spatterisle
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spatterisle.highway.tests
+        GENERATE_INFOPLIST_FILE: YES
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        SWIFT_VERSION: "6.2"
+        SWIFT_STRICT_CONCURRENCY: complete
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Spatterisle.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Spatterisle"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        CODE_SIGN_STYLE: Automatic
+  SpatterisleUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [SpatterisleUITests]
+    dependencies:
+      - target: Spatterisle
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spatterisle.highway.uitests
+        TEST_TARGET_NAME: Spatterisle
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Spatterisle:
+    build:
+      targets:
+        Spatterisle: all
+        SpatterisleTests: [test]
+    test:
+      targets:
+        - SpatterisleTests
+        - SpatterisleUITests

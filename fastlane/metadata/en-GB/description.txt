@@ -1,0 +1,5 @@
+Hold the rain-soaked road to build charge, then release to slide your chicken towards the next pad. The landing marker lights up when your charge is in range. Land to keep the chain going. Miss and the chain ends, with your best pad saved.
+
+Rain cycles through three speeds, changing how quickly charge builds. Compare the same hold at each speed, revisit dated attempts in the Ledger, or replay the illustrated introduction from Setup.
+
+Chikway plays offline on iPhone and iPad. VoiceOver provides Charge and Release actions, and the game follows your system Reduce Motion setting.
